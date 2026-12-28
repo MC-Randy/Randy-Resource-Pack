@@ -3,12 +3,16 @@ Copyright (c) 2026 roview22
 
 VANILLA TWEAKS FILES
 These files are from, or based on, Vanilla Tweaks:
-- textures/blocks/*
-- textures/entity/pistonarm* 
-- textures/terrain_texture.json
-- ui/*
-- blocks.json
-
+- assets/minecraft/blockstates/*
+- assets/minecraft/font/default.json
+- assets/minecraft/items/note_block.json
+- assets/minecraft/lang/en_us.json lines 2-24
+- assets/minecraft/models/block/*
+- assets/minecraft/models/item/*
+- assets/minecraft/textures/block/*
+- assets/minecraft/textures/entity/shield/*
+- assets/minecraft/textures/gui/sprites/containers/brewing_stand
+- assets/minecraft/textures/misc/redstone.png
 
 They are covered by the Vanilla Tweaks License, found in
 LICENSE-VanillaTweaks. My rules below do not apply to them.
