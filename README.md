@@ -1,25 +1,33 @@
 
 # Randy Pack
 
-This is the texture pack used for the Minecraft Server, Randy. While the GitHub contains the most up to date version, that version may or may not be uploaded to the server currently.
+This is the texture pack used on the Minecraft server Randy.
 
-**ALL FEATURES:**
-- Armor stands do not have a stone base in their model.
-- Cooked Porkchops are Hotdogs.
-- Raw Porkchops are Raw Hotdogs.
-- Totems of Undying are Shrimps of Undying.
-- Hoppers show directionality and powered state in their texture.
-- Observers show directionality and powered state in the side of their texture.
-- Sticky Pistons have a distinct side texture.
-- The echo shard texture is a golden key.
-- All RON Members have a painting with their face on it.
-- There is a painting with the Shrimp icon on it.
-- There is a painting of a group photo during Bigger Bertha.
-- Potion particles are invisible.
-- There is a Randy subtitle on the main screen.
-- There is a Randy title when loading into Realms.
-- The Panorama has been replaced with one of The Walls.
-- All of a villagers trades are visible initially.
+# All Features
+
+## Redstone
+- Redstone dust shows its power level (0–15)
+- Note blocks show click count (0–24) and color-coded note name
+- Observers have direction markings and a lit powered state
+- Dispensers and droppers have direction markings
+- Side-facing hoppers have direction arrows
+- Sticky pistons show slime on the sides and back
+
+## Interface
+- Brewing stand has ingredient and modifier guides
+- Music disc names show their comparator signal strength
+- Custom title screen panorama of The Walls
+- "Java Edition" title replaced with "RANDY"
+
+## Items
+- Raw porkchop → Raw Hotdog
+- Cooked porkchop → Hotdog
+- Totem of Undying → Shrimp of Undying
+- Echo shard looks like a gold key
+
+## Misc
+- Higher-resolution shield and shield patterns
+- Nine replaced paintings
 
 ## Credits
 
